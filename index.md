@@ -29,14 +29,15 @@ layout: default
   <div class="home-updates-scroll" tabindex="0" role="region" aria-label="Updates">
     <table class="home-updates">
       <tbody>
-        <tr><th scope="row">July 2025</th><td>Joined <a href="https://www.oracle.com/">Oracle Financial Services Software</a> as an Application Software Developer 1.</td></tr>
-        <tr><th scope="row">May 2025</th><td>Started mentoring <a href="https://summerofcode.withgoogle.com/">Google Summer of Code</a> projects at the <a href="https://mifos.org/">Mifos Initiative</a>, supporting two projects.</td></tr>
-        <tr><th scope="row">Jan 2025</th><td>Joined <a href="https://altair.com/">Altair</a> as a Quality Assurance Intern.</td></tr>
-        <tr><th scope="row">June 2024</th><td>Started as a Software Intern at <a href="https://mifos.org/">Mifos</a>.</td></tr>
-        <tr><th scope="row">Feb 2024</th><td>Started an applied AI and ML internship at <a href="https://research.samsung.com/sri-b">Samsung R&D Institute India</a>.</td></tr>
-        <tr><th scope="row">2024</th><td>Ranked 281 globally in <a href="https://www.tcs.com/">TCS</a> CodeVita Round II.</td></tr>
-        <tr><th scope="row">2024</th><td>Selected for <a href="https://codeforgoodtech.in/">Code for GoodTech</a> among more than 10,000 contributors.</td></tr>
-        <tr><th scope="row">2023</th><td>Contributed to <a href="https://ucsc-ospo.github.io/project/osre24/ucsc/polyphy/">PolyPhy</a> at CROSS, UC Santa Cruz.</td></tr>
+        <tr><th scope="row">March 2026</th><td>Contributed to the release of <a href="https://lnkd.in/p/dFGxtNVQ"><img class="update-logo" src="{{ '/assets/mifos-gazelle.png' | relative_url }}" alt="">Mifos Gazelle v2.0.0</a>, improving memory usage and deployment.</td></tr>
+        <tr><th scope="row">July 2025</th><td>Joined <a href="https://www.oracle.com/"><img class="update-logo" src="{{ '/assets/update-logos/oracle.png' | relative_url }}" alt="">Oracle Financial Services Software</a> as an Application Software Developer 1.</td></tr>
+        <tr><th scope="row">May 2025</th><td>Started mentoring <a href="https://summerofcode.withgoogle.com/">Google Summer of Code</a> projects at the <a href="https://mifos.org/"><img class="update-logo" src="{{ '/assets/mifos-initiative.png' | relative_url }}" alt="">Mifos Initiative</a>, supporting two projects.</td></tr>
+        <tr><th scope="row">Jan 2025</th><td>Joined <a href="https://altair.com/"><img class="update-logo" src="{{ '/assets/update-logos/altair.png' | relative_url }}" alt="">Altair</a> as a Quality Assurance Intern.</td></tr>
+        <tr><th scope="row">June 2024</th><td>Started as a Software Intern at <a href="https://mifos.org/"><img class="update-logo" src="{{ '/assets/mifos-initiative.png' | relative_url }}" alt="">Mifos</a>.</td></tr>
+        <tr><th scope="row">Feb 2024</th><td>Started an applied AI and ML internship at <a href="https://research.samsung.com/sri-b"><img class="update-logo" src="{{ '/assets/update-logos/samsung.png' | relative_url }}" alt="">Samsung R&D Institute India</a>.</td></tr>
+        <tr><th scope="row">Aug 2024</th><td>Ranked 281 globally in <a href="https://www.tcs.com/"><img class="update-logo" src="{{ '/assets/update-logos/tcs.png' | relative_url }}" alt="">TCS</a> CodeVita Round II.</td></tr>
+        <tr><th scope="row">Feb 2024</th><td>Selected for <a href="https://codeforgoodtech.in/"><img class="update-logo" src="{{ '/assets/update-logos/code-for-govtech.png' | relative_url }}" alt="">Code for GovTech</a> among more than 10,000 contributors.</td></tr>
+        <tr><th scope="row">Feb 2023</th><td>Contributed to <a href="https://ucsc-ospo.github.io/project/osre24/ucsc/polyphy/"><img class="update-logo" src="{{ '/assets/update-logos/polyphy.png' | relative_url }}" alt="">PolyPhy</a> at CROSS, UC Santa Cruz.</td></tr>
       </tbody>
     </table>
   </div>
