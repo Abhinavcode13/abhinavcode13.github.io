@@ -1,9 +1,9 @@
 ---
 layout: page
 title: CV
-permalink: /assets/cv1.pdf
+permalink: /cv/
 order: 5
 exclude: false
 ---
 
-[CV]({{ site.url }}/assets/cv1.pdf)
+[Download my CV (PDF)]({{ '/assets/abhinav-cv-2027.pdf' | relative_url }})
