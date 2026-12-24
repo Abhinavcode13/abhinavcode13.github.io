@@ -49,6 +49,14 @@
   }
   .home-updates th, .home-updates td { padding: 5px 8px 5px 0; text-align: left; vertical-align: top; }
   .home-updates th { width: 90px; white-space: nowrap; color: #777; font-size: 14px; font-weight: 400; }
+  .home-updates .update-logo {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    vertical-align: -4px;
+    margin-right: 4px;
+  }
 }
 
 @media screen and (max-width: 600px) {
