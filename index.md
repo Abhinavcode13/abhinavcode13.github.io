@@ -1,30 +1,43 @@
 ---
-layout: page
+layout: default
 ---
 
-{% include JB/setup %}
+<div class="home-bio">
+  <div class="home-about">
+    <figure class="home-profile">
+      <img src="{{ '/assets/profile.jpg' | relative_url }}" alt="Abhinav Kumar">
+      <figcaption>
+        <strong>Abhinav Kumar</strong> · Bangalore, India
+        <span class="home-socials">
+          <a href="https://github.com/{{ site.github_username }}" aria-label="GitHub" title="GitHub">{% include icon-github.svg %}</a>
+          <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" aria-label="LinkedIn" title="LinkedIn">{% include icon-linkedin.svg %}</a>
+          <a href="mailto:abhinavkumar130503@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          <a href="{{ '/assets/abhinav-cv-2027.pdf' | relative_url }}" aria-label="CV" title="CV"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v5h4 M9 12h6 M9 16h6"/></svg></a>
+        </span>
+      </figcaption>
+    </figure>
+      <p>I’m <strong>Abhinav Kumar</strong>, an <strong>Application Software Developer</strong> at <a href="https://www.oracle.com/"><strong>Oracle Financial Services Software</strong></a> in Bangalore. I work on backend services for financial products, using <a href="https://dev.java/">Java</a>, <a href="https://helidon.io/">Helidon</a>, and <a href="https://www.oracle.com/database/">Oracle Database</a>.</p>
+      <p>I graduated from <a href="https://www.bmsce.ac.in/"><strong>B.M.S. College of Engineering</strong></a> with a B.E. in Computer Science and Engineering, earning a GPA of 8.76/10.</p>
+  <p>At Oracle, I have developed and maintained <strong>more than 25 REST APIs</strong> for cloud and on-premises deployments. My work includes workspace management, tenant configurations, and database operations. I also led the migration of the Admin Console UI to the Rapid framework across <strong>three financial products</strong> and integrated conversational chat into the landing page service.</p>
+  <p>I contribute to the <a href="https://mifos.org/"><strong>Mifos Initiative</strong></a>, where I worked on <a href="https://github.com/openMF/mifos-gazelle">Mifos Gazelle</a> and mentored <strong>two <a href="https://summerofcode.withgoogle.com/">Google Summer of Code</a> projects</strong>. Gazelle supports automated deployment of financial platforms. By consolidating MySQL and Apache Kafka <a href="https://helm.sh/">Helm</a> charts, I helped reduce infrastructure memory use <strong>from 16 GB to 8 GB</strong>.</p>
+  <p>Previously, I was a Quality Assurance Intern at <a href="https://www.sw.siemens.com/"><strong>Siemens Digital Industries Software</strong></a>, formerly Altair. I executed more than 500 test cases for Altair Cost AI and automated over 200 using <a href="https://katalon.com/">Katalon Studio</a> and <a href="https://www.getxray.app/">Jira Xray</a>.</p>
+  <p>At <a href="https://research.samsung.com/sri-b"><strong>Samsung R&D Institute India</strong></a>, I worked as a Project Intern in applied AI and ML. I designed and implemented the Chain-of-Conversational-Thoughts framework for voice assistants, fine-tuned conversational language models, and integrated retrieval augmented generation for contextual task decomposition.</p>
+  <p>My current interests include backend engineering, distributed systems, cloud infrastructure, and applied AI. I enjoy working with Java, <a href="https://www.python.org/">Python</a>, <a href="https://kubernetes.io/">Kubernetes</a>, and tools for building and deploying services. My blog posts are in the <a href="{{ '/archive/' | relative_url }}">archive</a>.</p>
+  </div>
 
-<img style="float: right; width: 35%; padding: 6px;" src=" {{ site.url }}/assets/profile.jpg">
-
-I am Abhinav Kumar. I'm a graduate from [BMS College of Engineering in Bangalore](https://www.bmsce.ac.in/), with a degree in computer science and engineering. Nowadays, learning microservices and go.
-
-I have been actively involved in the open source community through the [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) program. As part of my contributions to the [Mifos Initiative](https://mifos.org/), I have helped develop the [Mifos Gazelle Runtime Demo](https://github.com/openMF/mifos-gazelle-demo-runtime) and contributed to [Mifos Gazelle](https://github.com/openMF/mifos-gazelle). During my time as a Software Intern at Mifos, I also worked on reducing the memory footprint of Mifos Gazelle, making it more efficient and scalable.
-
-I have contributed to open source projects like <a href="https://github.com/kagent-dev/kagent">Kagent</a>, <a href="https://github.com/stan-smith/fossflow-lib">Fossflow-lib</a>, <a href="https://github.com/karmada-io/karmada">Karmada</a>, and <a href="https://github.com/opencost/opencost-website">Opencost (by IBM)</a>. I also did some fun internships at <a href="https://research.samsung.com/sri-b">Samsung R&D</a> (Summer 2024) and <a href="https://mifos.org/">Mifos</a> (Fall 2024). I also blog every now and then compiling my personal experiences; you can read my blog <a href="/archive/">here</a>.
-
-[CV / Resume]({{ site.url }}/assets/cv1.pdf)
-Email ID: abhinavkumar130503 [at] gmail [dot] com
-
-#### <b>Updates</b>
-
-<div style="height:250px;overflow:auto; border:1px solid #999; padding-left: 0.7em; padding-right: 0.7em">
-<table>
-<col width="100px">
-<col width="650px">
-<tr><td><b>July 2025:</b></td><td>Started working as an Applications Developer - 1 at <a href='https://www.oracle.com/'>Oracle (OFSS)</a>.</td></tr>
-<tr><td><b>May 2025:</b></td><td>Started working as a Google Summer of Code Mentor @ <a href='https://mifos.org/'>Mifos Initiative</a> for Mifos Gazelle projects.</td></tr>
-<tr><td><b>Jan 2025:</b></td><td>Started working as a Software Quality Assurance Intern at <a href='https://altair.com/'>Altair</a>.</td></tr>
-<tr><td><b>June 2024:</b></td><td>Started working as a Software Intern at the <a href='https://mifos.org/'>Mifos Initiative</a>.</td></tr>
-<tr><td><b>Feb 2024:</b></td><td>Started working as a Research & Development Intern at <a href='https://research.samsung.com/sri-b'>Samsung R&D Institute India</a>.</td></tr>
-</table>
+  <h2>Updates</h2>
+  <div class="home-updates-scroll" tabindex="0" role="region" aria-label="Updates">
+    <table class="home-updates">
+      <tbody>
+        <tr><th scope="row">July 2025</th><td>Joined <a href="https://www.oracle.com/">Oracle Financial Services Software</a> as an Application Software Developer 1.</td></tr>
+        <tr><th scope="row">May 2025</th><td>Started mentoring <a href="https://summerofcode.withgoogle.com/">Google Summer of Code</a> projects at the <a href="https://mifos.org/">Mifos Initiative</a>, supporting two projects.</td></tr>
+        <tr><th scope="row">Jan 2025</th><td>Joined <a href="https://altair.com/">Altair</a> as a Quality Assurance Intern.</td></tr>
+        <tr><th scope="row">June 2024</th><td>Started as a Software Intern at <a href="https://mifos.org/">Mifos</a>.</td></tr>
+        <tr><th scope="row">Feb 2024</th><td>Started an applied AI and ML internship at <a href="https://research.samsung.com/sri-b">Samsung R&D Institute India</a>.</td></tr>
+        <tr><th scope="row">2024</th><td>Ranked 281 globally in <a href="https://www.tcs.com/">TCS</a> CodeVita Round II.</td></tr>
+        <tr><th scope="row">2024</th><td>Selected for <a href="https://codeforgoodtech.in/">Code for GoodTech</a> among more than 10,000 contributors.</td></tr>
+        <tr><th scope="row">2023</th><td>Contributed to <a href="https://ucsc-ospo.github.io/project/osre24/ucsc/polyphy/">PolyPhy</a> at CROSS, UC Santa Cruz.</td></tr>
+      </tbody>
+    </table>
+  </div>
 </div>

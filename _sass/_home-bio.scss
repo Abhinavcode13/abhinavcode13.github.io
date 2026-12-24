@@ -1,0 +1,60 @@
+.home-bio {
+  p { margin-bottom: 15px; }
+  a:hover { text-decoration: underline; }
+  .home-subtitle { color: #666; font-style: italic; margin-bottom: 22px; }
+  .home-about { display: flow-root; }
+  .home-profile {
+    float: right;
+    width: 40%;
+    max-width: 320px;
+    margin: 0 0 12px 20px;
+    text-align: center;
+  }
+  .home-profile img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    padding: 0;
+    border: 0;
+  }
+  .home-profile figcaption { margin-top: 6px; color: #666; }
+  .home-socials { display: flex; justify-content: center; gap: 10px; margin-top: 5px; }
+  .home-socials a { display: inline-flex; color: #666; }
+  .home-socials svg { width: 16px; height: 16px; }
+  .home-contact { font-size: 15px; overflow-wrap: anywhere; }
+  h2 { font-size: 26px; margin: 28px 0 12px; border-bottom: 1px solid #ddd; }
+  .home-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    gap: 24px;
+    margin: 28px 0;
+  }
+  .home-logo-grid a { display: block; }
+  .home-logo-grid img { display: block; width: 100%; height: 100px; object-fit: contain; }
+  .home-updates-scroll { max-height: 200px; overflow-y: auto; }
+  table.home-updates {
+    width: 100%;
+    margin: 0;
+    border: 0;
+    border-collapse: collapse;
+    font-size: inherit;
+    background: transparent;
+  }
+  .home-updates tr, .home-updates td, .home-updates th {
+    background: transparent;
+    border: 0;
+  }
+  .home-updates th, .home-updates td { padding: 5px 8px 5px 0; text-align: left; vertical-align: top; }
+  .home-updates th { width: 90px; white-space: nowrap; color: #777; font-size: 14px; font-weight: 400; }
+}
+
+@media screen and (max-width: 600px) {
+  .home-bio {
+    .home-profile { float: none; width: 65%; margin: 0 auto 16px; }
+    .home-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .home-logo-grid img { height: 80px; }
+  }
+}

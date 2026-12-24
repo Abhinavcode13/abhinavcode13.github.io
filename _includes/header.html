@@ -15,6 +15,7 @@
       </a>
 
       <div class="trigger">
+        <a class="page-link" href="{{ site.baseurl }}/">About</a>
         {% assign sorted_pages = site.pages | sort:"order" %} {% for my_page in
         sorted_pages %} {% unless my_page.exclude %} {% if my_page.title %}
         <a class="page-link" href="{{ my_page.url | prepend: site.baseurl }}">{{ my_page.title }}</a>
